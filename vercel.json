@@ -1,0 +1,1 @@
+{"framework":null,"installCommand":"echo Prebuilt","buildCommand":"unzip -qo hiresense-corrected.zip -d dist && rm -f dist/vercel.json","outputDirectory":"dist","rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
